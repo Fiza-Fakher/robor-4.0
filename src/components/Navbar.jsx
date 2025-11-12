@@ -10,7 +10,7 @@ function Navbar() {
       <nav className="flex items-center justify-between bg-gradient-to-tr from-purple-950 via-purple-800 to-fuchsia-600 text-white py-4 md:py-6 px-2 md:px-4">
 
         <Link to="/" className="flex-shrink-0">
-          <img src="logo.svg" alt="" className="ml-2 h-8 md:h-10 w-auto"/>
+          <img src="logo.png" alt="" className="ml-2 h-8 md:h-10 w-auto"/>
         </Link>
 
         <ul className='hidden lg:flex gap-6'>
